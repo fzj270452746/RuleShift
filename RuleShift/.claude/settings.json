@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project RuleShift.xcodeproj -scheme RuleShift -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(xcodebuild -scheme RuleShift -destination 'platform=iOS Simulator,name=iPhone 16' -configuration Debug build)",
+      "Skill(update-config)",
+      "Skill(update-config:*)"
+    ],
+    "additionalDirectories": [
+      "/Users/hades/.claude"
+    ]
+  }
+}
